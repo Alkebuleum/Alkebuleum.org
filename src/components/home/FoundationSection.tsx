@@ -15,10 +15,11 @@ export default function FoundationSection() {
               Stewarded by the Alkebuleum Foundation.
             </h2>
             <p style={{ color: 'var(--ink-mute)', fontSize: 15.5, lineHeight: 1.7, marginBottom: 24, maxWidth: 520 }}>
-              The Foundation does not control the network. It stewards it — working with the Alkebuleum Council on governance, technical integrity and institutional coordination, so the infrastructure behind Alke Network serves the public interest.
+              The Foundation does not control the network. It stewards it — working with the Alkebuleum Council on governance and technical integrity, and helping organizations set up their own AlkeLedger: a sovereign ledger anchored to Alke Network.
             </p>
             <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
               <Link className="btn btn-violet" to="/foundation">Meet the Foundation →</Link>
+              <Link className="btn btn-outline" to="/alkeledger" style={{ color: '#0a0a0c', borderColor: 'rgba(0,0,0,.2)' }}>AlkeLedger</Link>
               <a className="btn btn-outline" href="https://council.alkebuleum.org" target="_blank" rel="noopener noreferrer" style={{ color: '#0a0a0c', borderColor: 'rgba(0,0,0,.2)' }}>The Council</a>
             </div>
           </div>

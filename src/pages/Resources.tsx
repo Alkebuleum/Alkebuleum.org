@@ -28,7 +28,7 @@ const DOCS = [
   {
     category: 'Ecosystem',
     items: [
-      { title: 'AlkeLedger', desc: 'Blockchain-anchored ledger for institutional records, documents, and accountability.', href: '/alkeledger', external: false },
+      { title: 'AlkeLedger', desc: "Your organization's own sovereign ledger, set up with the Foundation and anchored to Alke Network.", href: '/alkeledger', external: false },
       { title: 'AlkePay', desc: 'Payment request links, collections, disbursements, and automatic ledger updates.', href: '/alkepay', external: false },
       { title: 'AlkeID', desc: 'Identity infrastructure for trusted people, institutions, credentials, and participation.', href: '/alkeid', external: false },
       { title: 'AlkeCredit', desc: 'Reputation and credit infrastructure for people and organizations.', href: '/alkecredit', external: false },

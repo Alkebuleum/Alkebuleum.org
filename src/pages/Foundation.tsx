@@ -102,6 +102,28 @@ export default function Foundation() {
         </div>
       </section>
 
+      {/* AlkeLedger: the Foundation sets up organizations' own ledgers */}
+      <Section id="ledgers" eyebrow="AlkeLedger" title="Your own ledger, anchored to Alke Network."
+        lead="The Foundation helps organizations set up their own AlkeLedger: a custom, sovereign ledger that runs inside the organization and anchors proofs of its records to the Alke Network mainnet, which is moving to post-quantum security.">
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: 20, marginBottom: 28 }}>
+          {[
+            ['Design', 'What your ledger records, who writes to it, who reads it, and what is proven publicly.'],
+            ['Set up & run', 'A ledger built around how your organization works, under your control, private data kept inside.'],
+            ['Anchor', 'Proofs of your records written to Alke Network, verifiable by anyone, built to last.'],
+          ].map(([t, d], i) => (
+            <div key={t} style={CARD}>
+              <div style={{ ...MONO, marginBottom: 12 }}>{String(i + 1).padStart(2, '0')}</div>
+              <div style={CARD_TITLE}>{t}</div>
+              <p style={TEXT}>{d}</p>
+            </div>
+          ))}
+        </div>
+        <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
+          <a className="btn btn-violet" href="mailto:info@alkebuleum.org?subject=AlkeLedger%20setup">Set up your ledger →</a>
+          <a className="btn btn-outline" href="/alkeledger" style={{ color: '#0a0a0c', borderColor: 'rgba(0,0,0,.2)' }}>About AlkeLedger</a>
+        </div>
+      </Section>
+
       {/* 3. Focus areas */}
       <Section id="focus" eyebrow="Focus areas" title="Focus areas." bg="#f6f4f1"
         lead="The Foundation supports infrastructure across six institutional domains. Each is delivered through ecosystem applications operating on the Alkebuleum network.">

@@ -22,7 +22,7 @@ const USECASES = [
 
 const ECOSYSTEM = [
   { name: 'Alkebuleum Council', desc: 'Governance and reputable authority for the network.', href: '/council' },
-  { name: 'AlkeLedger', desc: 'The institutional ledger where every payment is anchored.', href: '/alkeledger' },
+  { name: 'AlkeLedger', desc: "Your organization's own ledger, where every payment is recorded and anchored to Alke Network.", href: '/alkeledger' },
   { name: 'AlkeID', desc: 'Identity infrastructure for verified payment participants.', href: '/alkeid' },
   { name: 'AlkeCredit', desc: 'Credit reputation built from payment history.', href: '/alkecredit' },
   { name: 'ALKE', desc: 'Native asset settling every AlkePay transaction.', href: '/alkecoin' },

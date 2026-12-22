@@ -19,7 +19,7 @@ const WHO = [
 ]
 
 const ECOSYSTEM = [
-  { name: 'AlkeLedger', desc: 'Institutional ledger for records and accountability.', href: '/alkeledger' },
+  { name: 'AlkeLedger', desc: "Your organization's own ledger, anchored to Alke Network.", href: '/alkeledger' },
   { name: 'AlkePay', desc: 'Payment requests, collections, and disbursements.', href: '/alkepay' },
   { name: 'AlkeID', desc: 'Identity infrastructure for trusted participation.', href: '/alkeid' },
   { name: 'AlkeCredit', desc: 'Reputation and credit infrastructure for Africa.', href: '/alkecredit' },

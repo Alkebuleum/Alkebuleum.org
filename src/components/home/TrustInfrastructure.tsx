@@ -8,7 +8,7 @@ const ECOSYSTEM = [
   },
   {
     name: 'AlkeLedger',
-    desc: 'Blockchain-anchored ledger for institutions, records, documents, and accountability.',
+    desc: "Your organization's own sovereign ledger, anchored to Alke Network.",
     href: '/alkeledger',
   },
   {
