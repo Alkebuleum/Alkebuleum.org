@@ -72,6 +72,10 @@ export default function HeroSection({ onContact }: Props) {
           <a className="btn btn-violet" href="#developers">Start Building</a>
           <button className="btn btn-outline" onClick={onContact}>Contact</button>
         </div>
+        <p className="hero-sub rise d4" style={{ fontSize: 14, opacity: 0.7, marginTop: 20 }}>
+          Alkebuleum is the foundation and infrastructure behind{' '}
+          <a href="https://alke.network" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', textDecoration: 'underline' }}>Alke Network</a>, the public blockchain.
+        </p>
       </div>
     </section>
   )

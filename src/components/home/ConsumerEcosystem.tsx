@@ -35,7 +35,7 @@ function NuruOrbit({ cx, r, dur, pathId }: { cx: number, r: number, dur: string,
       <circle r={r * 0.46} fill="#d97706"/>
       <text y={r * 3.1} textAnchor="middle"
         fontFamily="'Space Grotesk',sans-serif" fontSize={r * 1.18} fontWeight="700"
-        fill="rgba(253,230,138,0.9)" letterSpacing="0.05em">Nuru AI</text>
+        fill="rgba(253,230,138,0.9)" letterSpacing="0.05em">Kedo AI</text>
     </g>
   )
 }
@@ -278,7 +278,7 @@ export default function ConsumerEcosystem() {
           <div className="sec-head center">
             <span className="eyebrow" style={{ color: 'var(--purple-deep)' }}>— The Trust Ecosystem</span>
             <h2>One chain. <span className="hl">Four protocols.</span><br />One sovereign AI.</h2>
-            <p>The Alkebuleum Blockchain sits at the center — governed by the Council, orbited by AlkePay, AlkeLedger, AlkeCredit, and AlkeID, and illuminated by Nuru AI.</p>
+            <p>The Alkebuleum Blockchain sits at the center — governed by the Council, orbited by AlkePay, AlkeLedger, AlkeCredit, and AlkeID, and illuminated by Kedo AI.</p>
           </div>
 
           <div style={{
@@ -325,7 +325,7 @@ export default function ConsumerEcosystem() {
         </div>
       </section>
 
-      {/* ── 3. Meet Nuru (dark) ── */}
+      {/* ── 3. Meet Kedo (dark) ── */}
       <section style={{
         background: '#000',
         padding: '88px 0 100px',
@@ -354,10 +354,10 @@ export default function ConsumerEcosystem() {
                 lineHeight: 1.05,
                 marginBottom: 20,
               }}>
-                Meet<br /><em style={{ fontStyle: 'normal', color: 'var(--nuru-gold)' }}>Nuru AI.</em>
+                Meet<br /><em style={{ fontStyle: 'normal', color: 'var(--nuru-gold)' }}>Kedo AI.</em>
               </h2>
               <p style={{ color: 'rgba(255,255,255,0.55)', fontSize: 16, lineHeight: 1.65, marginBottom: 32, maxWidth: 480 }}>
-                Sovereign AI assistant built natively on Alkebuleum. Send money, verify documents, manage your AlkeID — all in plain language. No crypto experience required.
+                The AI guide in the ALKÉ Network app (formerly Nuru), built natively on Alkebuleum. Send money, verify documents, manage your AlkeID — all in plain language. No crypto experience required.
               </p>
               <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 10, marginBottom: 36 }}>
                 {[
@@ -380,8 +380,8 @@ export default function ConsumerEcosystem() {
                 >
                   Download on Google Play →
                 </a>
-                <a className="btn btn-ghost-light" href="https://nuruai.org" target="_blank" rel="noopener noreferrer">
-                  Visit nuruai.org
+                <a className="btn btn-ghost-light" href="https://app.alke.network" target="_blank" rel="noopener noreferrer">
+                  Visit app.alke.network
                 </a>
               </div>
             </div>
@@ -397,9 +397,9 @@ export default function ConsumerEcosystem() {
               width: '100%',
             }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: 10, paddingBottom: 16, borderBottom: '1px solid rgba(255,255,255,0.06)', marginBottom: 16 }}>
-                <div style={{ width: 36, height: 36, borderRadius: '50%', background: 'linear-gradient(135deg, var(--purple-deep), var(--nuru-gold))', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 700, fontSize: 14, color: '#fff' }}>N</div>
+                <div style={{ width: 36, height: 36, borderRadius: '50%', background: 'linear-gradient(135deg, var(--purple-deep), var(--nuru-gold))', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 700, fontSize: 14, color: '#fff' }}>K</div>
                 <div>
-                  <div style={{ fontSize: 13, fontWeight: 600, color: '#fff' }}>Nuru</div>
+                  <div style={{ fontSize: 13, fontWeight: 600, color: '#fff' }}>Kedo</div>
                   <div style={{ fontSize: 10, color: '#22c55e', display: 'flex', alignItems: 'center', gap: 4 }}>
                     <span style={{ width: 4, height: 4, borderRadius: '50%', background: '#22c55e', display: 'inline-block' }}/>
                     Online · Sovereign
@@ -407,7 +407,7 @@ export default function ConsumerEcosystem() {
                 </div>
               </div>
               {[
-                { role: 'ai',   text: 'Sannu! I\'m Nuru. Want to send money home, verify a document, or set up your AlkeID?' },
+                { role: 'ai',   text: 'Sannu! I\'m Kedo. Want to send money home, verify a document, or set up your AlkeID?' },
                 { role: 'user', text: 'Send $200 to my sister in Lagos' },
                 { role: 'ai',   text: '✓ Best route via Alkebuleum\n$200 → ₦186,400 · fee $0.80\nArrives in ~4 seconds' },
                 { role: 'ai',   text: 'Confirm send?' },
@@ -425,7 +425,7 @@ export default function ConsumerEcosystem() {
                 </div>
               ))}
               <div style={{ marginTop: 12, border: '1px solid rgba(255,255,255,0.08)', borderRadius: 10, padding: '10px 14px', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-                <span style={{ fontSize: 12, color: 'rgba(255,255,255,0.2)' }}>Ask Nuru anything…</span>
+                <span style={{ fontSize: 12, color: 'rgba(255,255,255,0.2)' }}>Ask Kedo anything…</span>
                 <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="rgba(139,109,255,0.6)" strokeWidth="2" strokeLinecap="round"><path d="M2 8l12-5-4 12-2-5-6-2z"/></svg>
               </div>
             </div>

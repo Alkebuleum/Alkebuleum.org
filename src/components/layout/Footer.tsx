@@ -15,6 +15,7 @@ export default function Footer() {
               </span>
             </a>
             <p>The blockchain infrastructure for digital Africa. Built for governments, institutions, the continent, and the diaspora.</p>
+            <p style={{ marginTop: 8, fontSize: 13, opacity: 0.75 }}>Alkebuleum is the foundation and infrastructure behind <a href="https://alke.network" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', textDecoration: 'underline' }}>Alke Network</a>, the public blockchain.</p>
             <p style={{ marginTop: 8, fontSize: 13, opacity: 0.6 }}><a href="mailto:info@alkebuleum.org" style={{ color: 'inherit' }}>info@alkebuleum.org</a></p>
             <div className="foot-social">
               <a href="https://twitter.com/alkebuleum" target="_blank" rel="noopener noreferrer" aria-label="X">

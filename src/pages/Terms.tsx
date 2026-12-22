@@ -52,7 +52,7 @@ const SECTIONS = [
   {
     title: 'Third-Party Links and Apps',
     body: [
-      'The Site links to third-party applications (Amvault, JollofSwap, Nuru, Governance Portal, and others). These are independent products. We do not control their content, privacy practices, or terms of service.',
+      'The Site links to third-party applications (Amvault, JollofSwap, ALKÉ Network app (formerly Nuru), Governance Portal, and others). These are independent products. We do not control their content, privacy practices, or terms of service.',
       'Use of third-party applications is at your own risk. We are not liable for any loss or damage resulting from your use of those applications.',
     ],
   },

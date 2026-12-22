@@ -14,7 +14,7 @@ const mono = { fontFamily: "'JetBrains Mono',monospace", fontSize: 13 } as const
 const CHECKLIST = [
   'Your contract is deployed on Alkebuleum Mainnet (chain ID 237422), and you have its address.',
   `A wallet holding at least ${FEE} plus a little for gas, per registration or verification.`,
-  'Nuru on your phone, or a browser wallet such as MetaMask. AlkeScan adds the Alkebuleum network for you.',
+  'The ALKÉ Network app (formerly Nuru) on your phone, or a browser wallet such as MetaMask. AlkeScan adds the Alkebuleum network for you.',
   'For a token: a short description (10+ characters), and optionally an https:// link to a square logo and your website.',
   'For a contract: the Standard JSON input from the exact build you deployed, and optionally the deployment transaction hash.',
 ]
@@ -24,8 +24,8 @@ const TOKEN_STEPS = [
   <>Paste your <b>token contract address</b>. Name, symbol and supply are read from the chain, so they always match your contract.</>,
   <>Add a <b>description</b> (10–500 characters). It appears on your token's page.</>,
   <>Optionally add a <b>logo URL</b> (square PNG or SVG) and a <b>website</b>. Both must start with <code style={mono}>https://</code>.</>,
-  <>Click <b>Pay {FEE} &amp; register</b>, connect <b>Nuru</b> or a <b>browser wallet</b>, and approve the payment.</>,
-  <>Keep the page open while it confirms the payment (2 confirmations). When it says <b>listed</b>, your token appears on AlkeScan, JollofSwap and Nuru.</>,
+  <>Click <b>Pay {FEE} &amp; register</b>, connect the <b>ALKÉ Network app</b> or a <b>browser wallet</b>, and approve the payment.</>,
+  <>Keep the page open while it confirms the payment (2 confirmations). When it says <b>listed</b>, your token appears on AlkeScan, JollofSwap and the ALKÉ Network app.</>,
 ]
 
 const BUILD_SOURCES = [
@@ -49,7 +49,7 @@ const TROUBLE = [
   { q: "Compiled bytecode doesn't match the contract on chain", a: 'The source or settings differ from what you deployed. Use the build file from the actual deployment, with the same optimizer runs, EVM version and via-IR setting.' },
   { q: 'Compiled with Solidity X, but Y is selected', a: "Pick the version the message names; it's read from your contract's bytecode." },
   { q: "The source didn't compile", a: 'Use the full build file rather than a hand-made one. Every imported file must be included.' },
-  { q: "The Nuru relay didn't accept a request from this site", a: "You're paying from a linked Nuru key. Switch Nuru to your primary key, or open AlkeScan in the Nuru in-app browser." },
+  { q: "The ALKÉ Network relay didn't accept a request from this site", a: "You're paying from a linked key. Switch the ALKÉ Network app to your primary key, or open AlkeScan in the app's browser." },
   { q: 'Paid, but the page closed', a: "Don't pay again. For tokens, use “Already paid the fee?” with your payment hash. For contracts, verify again in the same browser; the payment is remembered." },
 ]
 
@@ -89,7 +89,7 @@ export default function AlkeScanGuide() {
           <span className="eyebrow" style={{ color: 'var(--accent)', marginBottom: 20, display: 'block' }}>— Developer guide</span>
           <h1 className="hero-title" style={{ fontSize: 'clamp(36px,5vw,64px)' }}>List your token. Verify your contract.</h1>
           <p className="hero-sub" style={{ maxWidth: 560 }}>
-            AlkeScan lets projects on Alkebuleum register tokens and publish verified source code themselves. Each costs {FEE}, paid with Nuru or a browser wallet.
+            AlkeScan lets projects on Alkebuleum register tokens and publish verified source code themselves. Each costs {FEE}, paid with the ALKÉ Network app or a browser wallet.
           </p>
           <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', marginTop: 32 }}>
             <a className="btn btn-primary" href={`${ALKESCAN}/tokens/register`} target="_blank" rel="noopener noreferrer">Register a token →</a>
@@ -117,7 +117,7 @@ export default function AlkeScanGuide() {
           <span className="eyebrow" style={{ marginBottom: 16, display: 'block' }}>— Tokens</span>
           <h2 style={h2Style}>Register your token</h2>
           <p style={lead}>
-            About five minutes. Listed tokens show their logo, description and website on AlkeScan, and appear in JollofSwap and Nuru.
+            About five minutes. Listed tokens show their logo, description and website on AlkeScan, and appear in JollofSwap and the ALKÉ Network app.
           </p>
           <Steps items={TOKEN_STEPS} />
           <p style={{ ...lead, marginTop: 24, marginBottom: 0 }}>

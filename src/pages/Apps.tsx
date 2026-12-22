@@ -18,12 +18,12 @@ const APPS = [
     ),
   },
   {
-    name: 'Nuru AI',
-    tagline: 'Your AI guide to the chain',
-    desc: 'Sovereign AI assistant built natively on Alkebuleum — lowering the onboarding curve so anyone can send, save, verify, and transact in plain language.',
+    name: 'ALKÉ Network app',
+    tagline: 'Wallet, identity and Kedo AI (formerly Nuru)',
+    desc: 'The ALKÉ Network app, with Kedo, its AI guide, built natively on Alkebuleum — lowering the onboarding curve so anyone can send, save, verify, and transact in plain language.',
     category: 'AI',
     status: 'live' as const,
-    href: 'https://nuruai.org',
+    href: 'https://app.alke.network',
     icon: (
       <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
         <circle cx="20" cy="20" r="7"/><path d="M20 4v4M20 32v4M4 20h4M32 20h4"/>
