@@ -92,18 +92,23 @@ export const TEAM: { label: string, members: { name: string, role: string, photo
     ]
   },
   {
+    "label": "Council Advisors",
+    "members": [
+      {
+        "name": "Therese Parker",
+        "role": "Council Advisor",
+        "photo": "/team/therese-parker.webp",
+        "links": []
+      }
+    ]
+  },
+  {
     "label": "Ambassadors",
     "members": [
       {
         "name": "Amine Duhumy",
         "role": "Senior Ambassador Coordinator",
         "photo": "/team/amine-duhumy.webp",
-        "links": []
-      },
-      {
-        "name": "Therese Parker",
-        "role": "Foundation Ambassador",
-        "photo": "/team/therese-parker.webp",
         "links": []
       },
       {
