@@ -95,6 +95,9 @@ export default function Navbar({ onContact }: Props) {
                 <Link className="drawer-link" to="/grants" onClick={close}>
                   Grants <ChevronRight />
                 </Link>
+                <Link className="drawer-link" to="/team" onClick={close}>
+                  Foundation &amp; team <ChevronRight />
+                </Link>
               </div>
 
               <div className="drawer-divider" />
