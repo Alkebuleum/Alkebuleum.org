@@ -4,6 +4,7 @@ import { TEAM } from '../../pages/teamData'
 // The Foundation on the home page, next to the Council it works with (owner,
 // 22 Dec 2026: alkebuleum.org is the Foundation's home now).
 export default function FoundationSection() {
+  // Executive & Operations, the Council Advisor, then Ambassadors: 10 faces, two rows of five.
   const people = TEAM.flatMap(g => g.members)
   return (
     <section className="sec" id="foundation" style={{ background: '#f6f4f1' }}>
@@ -23,8 +24,8 @@ export default function FoundationSection() {
               <a className="btn btn-outline" href="https://council.alkebuleum.org" target="_blank" rel="noopener noreferrer" style={{ color: '#0a0a0c', borderColor: 'rgba(0,0,0,.2)' }}>The Council</a>
             </div>
           </div>
-          <Link to="/foundation#team" style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 10, textDecoration: 'none' }} aria-label="The Foundation team">
-            {people.slice(0, 8).map(m => (
+          <Link to="/foundation#team" style={{ display: 'grid', gridTemplateColumns: 'repeat(5, 1fr)', gap: 10, textDecoration: 'none' }} aria-label="The Foundation team">
+            {people.slice(0, 10).map(m => (
               <div key={m.name} title={`${m.name} · ${m.role}`} style={{ aspectRatio: '1 / 1', borderRadius: 14, overflow: 'hidden', background: '#e9e6e1' }}>
                 <img src={m.photo} alt={m.name} loading="lazy" style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
               </div>
