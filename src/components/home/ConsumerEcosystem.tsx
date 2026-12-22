@@ -1,5 +1,14 @@
 import { Link } from 'react-router-dom'
 
+const LAYERS = [
+  { kicker: 'THE NETWORK', name: 'Alke Network', href: 'https://alke.network', link: 'alke.network',
+    text: 'The public blockchain and its coin, ALKE. The network people join, build on, and use every day.' },
+  { kicker: 'FOUNDATION & INFRASTRUCTURE', name: 'Alkebuleum', href: '/network', link: 'Network details',
+    text: 'The organisation and infrastructure behind Alke Network: the chain, its protocols, the Council, and tools for builders.' },
+  { kicker: 'APPS ON THE NETWORK', name: 'Apps', href: '/apps', link: 'See the apps',
+    text: 'The ALKÉ Network app with Kedo AI, JollofSwap, AlkeScan, and new projects built by the community.' },
+]
+
 const PROTOCOLS = [
   { num: '01', name: 'AlkeLedger',  sub: 'Ledger Protocol',   href: '/alkeledger' },
   { num: '02', name: 'AlkePay',     sub: 'Payment Protocol',  href: '/alkepay' },
@@ -185,7 +194,7 @@ function ArchDiagram() {
           {/* Cube */}
           <ellipse cx={CX} cy={CY} rx="54" ry="40" fill="url(#cgr)" className="cube-halo"/>
           <CubeFaces cx={CX} cy={CY} s={32}/>
-          <text x={CX} y={CY+52} textAnchor="middle" fontFamily="'JetBrains Mono',monospace" fontSize="8" fontWeight="500" fill="rgba(200,190,255,0.65)" letterSpacing="0.15em">ALKEBULEUM BLOCKCHAIN</text>
+          <text x={CX} y={CY+52} textAnchor="middle" fontFamily="'JetBrains Mono',monospace" fontSize="8" fontWeight="500" fill="rgba(200,190,255,0.65)" letterSpacing="0.15em">ALKE NETWORK</text>
 
           {/* Nuru AI */}
           <NuruOrbit cx={CX} r={8} dur="14s" pathId="nuru-path"/>
@@ -242,7 +251,7 @@ function ArchDiagram() {
           {/* Cube */}
           <ellipse cx={MCX} cy={MCY} rx="44" ry="32" fill="url(#m-cgr)" className="cube-halo"/>
           <CubeFaces cx={MCX} cy={MCY} s={26}/>
-          <text x={MCX} y={MCY+44} textAnchor="middle" fontFamily="'JetBrains Mono',monospace" fontSize="7.5" fontWeight="500" fill="rgba(200,190,255,0.7)" letterSpacing="0.13em">ALKEBULEUM BLOCKCHAIN</text>
+          <text x={MCX} y={MCY+44} textAnchor="middle" fontFamily="'JetBrains Mono',monospace" fontSize="7.5" fontWeight="500" fill="rgba(200,190,255,0.7)" letterSpacing="0.13em">ALKE NETWORK</text>
 
           {/* Nuru AI */}
           <NuruOrbit cx={MCX} r={7} dur="14s" pathId="m-nuru"/>
@@ -276,9 +285,9 @@ export default function ConsumerEcosystem() {
       <section className="sec" id="ecosystem" style={{ paddingTop: 100, paddingBottom: 0 }}>
         <div className="wrap">
           <div className="sec-head center">
-            <span className="eyebrow" style={{ color: 'var(--purple-deep)' }}>— The Trust Ecosystem</span>
-            <h2>One chain. <span className="hl">Four protocols.</span><br />One sovereign AI.</h2>
-            <p>The Alkebuleum Blockchain sits at the center — governed by the Council, orbited by AlkePay, AlkeLedger, AlkeCredit, and AlkeID, and illuminated by Kedo AI.</p>
+            <span className="eyebrow" style={{ color: 'var(--purple-deep)' }}>— The Alke Network Ecosystem</span>
+            <h2>One network. <span className="hl">Four protocols.</span><br />One AI guide.</h2>
+            <p>Alke Network, the public blockchain, sits at the center — built and run on Alkebuleum's infrastructure, governed by the Alkebuleum Council, orbited by AlkePay, AlkeLedger, AlkeCredit, and AlkeID, and guided by Kedo AI.</p>
           </div>
 
           <div style={{
@@ -288,6 +297,20 @@ export default function ConsumerEcosystem() {
             boxShadow: '0 24px 60px -16px rgba(94,58,255,0.14), 0 4px 16px rgba(0,0,0,0.08)',
           }}>
             <ArchDiagram />
+          </div>
+
+          {/* Who is who: the network, the foundation, the apps */}
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: 16, marginTop: 28 }}>
+            {LAYERS.map(l => (
+              <a key={l.name} href={l.href} target={l.href.startsWith('http') ? '_blank' : undefined}
+                rel="noopener noreferrer"
+                style={{ display: 'block', padding: '22px 22px 20px', borderRadius: 16, border: '1px solid rgba(0,0,0,0.08)', background: '#fff', textDecoration: 'none', color: '#0a0a0a' }}>
+                <div style={{ fontFamily: "'JetBrains Mono',monospace", fontSize: 10, letterSpacing: '.14em', color: 'var(--purple-deep)', marginBottom: 10 }}>{l.kicker}</div>
+                <div style={{ fontFamily: "'Space Grotesk',sans-serif", fontSize: 20, fontWeight: 600, letterSpacing: '-.01em', marginBottom: 8 }}>{l.name}</div>
+                <p style={{ fontSize: 14, lineHeight: 1.6, color: 'rgba(0,0,0,0.6)', marginBottom: 14 }}>{l.text}</p>
+                <span style={{ fontSize: 13, fontWeight: 600, color: 'var(--purple-deep)' }}>{l.link} →</span>
+              </a>
+            ))}
           </div>
         </div>
       </section>
