@@ -17,7 +17,7 @@ import AlkeID from './pages/AlkeID'
 import AlkeCredit from './pages/AlkeCredit'
 import Resources from './pages/Resources'
 import AlkeScanGuide from './pages/AlkeScanGuide'
-import Team from './pages/Team'
+import Foundation from './pages/Foundation'
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -62,8 +62,8 @@ export default function App() {
         <Route path="/apps" element={<Apps />} />
         <Route path="/events" element={<Events />} />
         <Route path="/grants" element={<Grants />} />
-        <Route path="/team" element={<Team />} />
-        <Route path="/foundation" element={<Team />} />
+        <Route path="/foundation" element={<Foundation />} />
+        <Route path="/team" element={<Foundation />} />
         <Route path="/tokenomics" element={<Tokenomics />} />
         <Route path="/privacy" element={<Privacy />} />
         <Route path="/terms" element={<Terms />} />

@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 const LAYERS = [
   { kicker: 'THE NETWORK', name: 'Alke Network', href: 'https://alke.network', link: 'alke.network',
     text: 'The public blockchain and its coin, ALKE. The network people join, build on, and use every day.' },
-  { kicker: 'FOUNDATION & INFRASTRUCTURE', name: 'Alkebuleum', href: '/team', link: 'The Foundation & team',
+  { kicker: 'FOUNDATION & INFRASTRUCTURE', name: 'Alkebuleum', href: '/foundation', link: 'The Foundation',
     text: 'The organisation and infrastructure behind Alke Network: the chain, its protocols, the Council, and tools for builders.' },
   { kicker: 'APPS ON THE NETWORK', name: 'Apps', href: '/apps', link: 'See the apps',
     text: 'The ALKÉ Network app with Kedo AI, JollofSwap, AlkeScan, and new projects built by the community.' },

@@ -75,7 +75,7 @@ export default function Footer() {
               <li><a href="/whitepaper.html" target="_blank" rel="noopener">Whitepaper</a></li>
               <li><Link to="/grants">Grants</Link></li>
               <li><Link to="/apps">Apps</Link></li>
-              <li><Link to="/team">Foundation &amp; team</Link></li>
+              <li><Link to="/foundation">The Foundation</Link></li>
               <li><a href="/brand/index.html">Brand assets</a></li>
               <li><a href="/media/">Media Kit</a></li>
             </ul>

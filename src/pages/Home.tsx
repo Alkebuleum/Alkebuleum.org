@@ -6,6 +6,7 @@ import TickerSection from '../components/home/TickerSection'
 import WhatIsSection from '../components/home/WhatIsSection'
 import ServicesSection from '../components/home/ServicesSection'
 import CouncilSection from '../components/home/CouncilSection'
+import FoundationSection from '../components/home/FoundationSection'
 import WhitepaperBand from '../components/home/WhitepaperBand'
 import ConsumerEcosystem from '../components/home/ConsumerEcosystem'
 import DevelopersSection from '../components/home/DevelopersSection'
@@ -63,6 +64,7 @@ export default function Home() {
 <WhatIsSection />
       <ServicesSection />
       <CouncilSection />
+      <FoundationSection />
       <WhitepaperBand />
       <ConsumerEcosystem />
       <DevelopersSection />
