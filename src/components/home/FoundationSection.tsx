@@ -3,9 +3,12 @@ import { TEAM } from '../../pages/teamData'
 
 // The Foundation on the home page, next to the Council it works with (owner,
 // 22 Dec 2026: alkebuleum.org is the Foundation's home now).
+const NOT_ON_HOME = ['Putugal Johnson']
+
 export default function FoundationSection() {
-  // Executive & Operations, the Council Advisor, then Ambassadors: 10 faces, two rows of five.
-  const people = TEAM.flatMap(g => g.members)
+  // 10 faces, two rows of five (owner's pick, 22 Dec 2026): everyone but the names left out
+  // here; the full team is on /foundation.
+  const people = TEAM.flatMap(g => g.members).filter(m => !NOT_ON_HOME.includes(m.name))
   return (
     <section className="sec" id="foundation" style={{ background: '#f6f4f1' }}>
       <div className="wrap" style={{ maxWidth: 1100 }}>
